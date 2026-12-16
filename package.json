@@ -1,0 +1,25 @@
+{
+  "name": "bazi-chart-skill",
+  "version": "1.0.0",
+  "description": "BaZi (Four Pillars / 四柱八字) chart calculator skill for Claude Code — deterministic pillars, ten gods, five-element scores, day-master strength and luck pillars with zero dependencies.",
+  "license": "MIT",
+  "private": true,
+  "bin": {
+    "bazi": "scripts/bazi.mjs"
+  },
+  "scripts": {
+    "test": "node tests/test.js && node tests/cli.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude-code-skill",
+    "bazi",
+    "four-pillars",
+    "八字",
+    "四柱",
+    "chinese-calendar",
+    "solar-terms"
+  ]
+}
