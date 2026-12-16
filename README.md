@@ -27,13 +27,13 @@ A [Claude Code](https://claude.com/claude-code) / agent skill that computes a **
 
 ```bash
 # clone straight into your personal skills directory
-git clone https://github.com/<owner>/bazi-chart-skill.git ~/.claude/skills/bazi-chart
+git clone https://github.com/lingruilin/bazi-chart-skill.git ~/.claude/skills/bazi-chart
 ```
 
 On Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/<owner>/bazi-chart-skill.git "$HOME\.claude\skills\bazi-chart"
+git clone https://github.com/lingruilin/bazi-chart-skill.git "$HOME\.claude\skills\bazi-chart"
 ```
 
 No clone? Copy this folder to `~/.claude/skills/bazi-chart` — that is all Claude Code needs; `SKILL.md` sits at the folder root.
